@@ -1,0 +1,20 @@
+From 8fbae8c23367e4a2b78e6930f6b62cc27e13df7a Mon Sep 17 00:00:00 2001
+From: rara <rayspc13@outlook.com>
+Date: Wed, 9 Dec 2026 15:50:52 +0100
+Subject: [PATCH] Ignore generated build files
+
+---
+ .gitignore | 4 ++++
+ 1 file changed, 4 insertions(+)
+ create mode 100644 .gitignore
+
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+index 0000000..6ff75f8
+--- /dev/null
++++ b/.gitignore
+@@ -0,0 +1,4 @@
++/.install/
++/esme-gpio-toggle
++/oe-logs
++/oe-workdir
