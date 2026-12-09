@@ -15,9 +15,9 @@ LIC_FILES_CHKSUM = ""
 # No information for SRC_URI yet (only an external source tree was specified)
 SRC_URI = "git://github.com/raam13-69/esme-gpio-toggle.git;protocol=https;branch=master \
            file://0002-Ignore-generated-build-files.patch \
-           file://0001-Update-Makefile-for-Yocto-build.patch \
            "
 SRCREV = "90e59850c5000a1aceaef49159b84bba39be4e2f"
+S = "${WORKDIR}/git"
 
 
 # NOTE: this is a Makefile-only piece of software, so we cannot generate much of the
